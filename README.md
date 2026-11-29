@@ -331,16 +331,6 @@ SaaS-focused development project.
 
 ---
 
-# 📈 CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rajpurohitpushpendra&bg_color=0B1020&color=58A6FF&line=00C896&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Activity" width="100%" />
-
-</div>
-
----
-
 # 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
